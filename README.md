@@ -5,6 +5,9 @@
 Lernprojekt von 2021 zur Umsetzung des Brettspiels Hive in Ada mit einer GtkAda-Oberfläche.
 Der vorhandene Quellstand ist öffentlich gesichert. Eine vollständige Prüfung der Spielregeln ist nicht erfolgt.
 
+**English** · A 2021 Ada learning project modelling the Hive board game with a GtkAda interface.
+Full rule conformance has not been verified. [llms.txt](llms.txt)
+
 [Projektstruktur](#projektstruktur) · [Entwicklung](#entwicklung) · [CI](docs/CI_CD.md) · [Mitmachen](CONTRIBUTING.md) · [Sicherheit](SECURITY.md)
 
 ## Enthaltener Stand

@@ -1,0 +1,17 @@
+# Hive in Ada mit GtkAda
+
+> Ada-Lernprojekt zum Brettspiel Hive. Enthält Spielbrett, Steine, Zuglogik und eine GtkAda-Oberfläche mit Glade sowie ein GNAT-Projekt für Windows.
+
+A 2021 Ada learning project modelling the Hive board game with a GtkAda interface. Full rule conformance has not been verified.
+
+## Einstieg
+
+- [Projektübersicht](https://raw.githubusercontent.com/adrianweidig/hive/main/README.md)
+- [GNAT-Projekt](https://raw.githubusercontent.com/adrianweidig/hive/main/Hive_Workspace/hive.gpr)
+- [Modelle, Controller und Oberfläche](https://github.com/adrianweidig/hive/tree/main/Hive_Workspace/src)
+- [Testverzeichnis](https://github.com/adrianweidig/hive/tree/main/Hive_Workspace/test)
+- [Projektprüfung](https://raw.githubusercontent.com/adrianweidig/hive/main/docs/CI_CD.md)
+
+## Projekthinweise
+
+- [Sicherheitshinweise](https://raw.githubusercontent.com/adrianweidig/hive/main/SECURITY.md)
